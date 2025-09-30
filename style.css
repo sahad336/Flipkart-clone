@@ -1,0 +1,249 @@
+body{
+    margin: 0;
+    background-color: aliceblue;
+}
+header{
+    width: 100%;
+    height: 70px;
+    background-color: rgb(255, 255, 255);
+    align-content: center;
+    position: fixed;
+    top: 0;    
+    z-index: 1;
+}
+.header-items{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.search-Box{
+    width: 462px;
+    height: 38px;
+    background-color: aliceblue;
+    border: none;
+    border-radius: 5px;
+}
+h3{
+    font-family: sans-serif;
+    font-weight: 500;
+    position: relative;
+    left: -29px;
+}
+.fa-magnifying-glass{
+    color: rgb(125, 129, 132);
+    position: relative;
+    top: 10px;
+    left: 10px;
+    font-size: 20px;
+}
+span{
+    color: rgb(125, 129, 132);
+    font-size: larger;
+    position: absolute;
+    top: 24px;
+    left: 281px;
+    font-family: sans-serif;
+}
+.fa-ellipsis-vertical{
+    color: black;
+    position: relative;
+    top: 0px;
+}
+.nav-box{
+    background-color: rgb(255, 255, 255);
+    width: 98%;
+    height: 135px;
+    margin: auto;
+    margin-top: 80px;
+    display: flex;
+    justify-content: space-evenly;
+    text-align: center;
+}
+.a1{
+    padding: 20px;
+}
+p{
+    font-size: 14px;
+    font-family: sans-serif;
+    position: relative;
+    top: -12px;
+
+}
+.carousal{
+    width: 98%;
+    height: 230px;
+    margin: auto;
+    margin-top: 10px;
+    background-color: rgb(255, 255, 255);
+}
+.carousal-img1{
+    max-width: 1240px;
+}
+.smartphones-box{
+    width: 79%;
+    height: 330px;
+    margin: auto;
+    margin-top: 10px;
+    background-color: rgb(255, 255, 255);
+}
+h2{
+    font-weight: bold;
+    font-family: sans-serif;
+    margin-left: 20px;
+}
+.mobile-card{
+    display: flex;
+    justify-content: space-evenly;
+    
+}
+.phone1{
+    max-width: 140px;
+    
+}
+.phone1:hover{
+    transform: scale(1.05);
+}
+.phone2{
+    max-width: 126px;
+}
+.phone2:hover{
+    transform: scale(1.05);
+}
+.phone4{
+    max-width: 150px;
+}
+.phone4:hover{
+    transform: scale(1.05);
+}
+.ads-box1{
+    width: 17%;
+    height: 330px;
+    margin: auto;
+    margin-top: 10px;
+    background-color: rgb(255, 255, 255);
+}
+.box1{
+    display: flex;
+}
+.phones{
+    text-align: center;
+}
+.phone-name{
+    margin-top:25px;
+}
+.phone-price{
+    font-weight: bold;
+    margin-top: -10px;
+}
+.ads-phone{
+    max-width: 215px;
+
+}
+.home-box{
+    width: 98%;
+    height: 330px;
+    margin: auto;
+    margin-top: 10px;
+    background-color: rgb(255, 255, 255);
+}
+.home-box > h2{
+    position: absolute;
+}
+.home-items{
+    display: flex;
+    justify-content: space-evenly;
+}
+.homeItem1{
+    margin-top: 45px;
+    text-align: center;
+}
+.homeItems-name{
+    margin-top:25px;
+}
+.homeItems-price{
+    font-weight: bold;
+    margin-top: -10px;
+}
+.img-box1{
+    width: 200px;
+    height: 200px;
+    margin-top: 15px;
+
+}
+.home-img1{
+    width: 160px;
+    height: 170px;
+}
+.home-img1:hover{
+    transform: scale(1.05);
+}
+.home-img3:hover{
+    transform: scale(1.05);
+}
+.home-img3{
+    width: 160px;
+    position: relative;
+    top: 45px;
+}
+.ad1-box{
+    background-color: rgb(255, 255, 255);
+    width: 98%;
+    height: 135px;
+    margin: auto;
+    margin-top: 10px;
+    display: flex;
+}
+.ads-img1{
+    max-width: 310px;
+}
+footer{
+    width: 100%;
+    height: 285px;
+    background-color: rgb(27, 26, 26);
+}
+a{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: small;
+    font-family: system-ui;
+}
+a:hover{
+    text-decoration: underline;
+}
+h4{
+    color: rgb(141, 139, 139);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: x-small;
+}
+li{
+    list-style: none;
+    font-size: small;
+    color: white;
+    font-family: system-ui;
+
+}
+.footer-colums{
+    display: flex;
+    justify-content: space-evenly;
+    padding: 20px;
+}
+.line{
+    border-left: 1px solid  rgb(91, 90, 90);;
+    margin-top: 19px;
+    height: 205px;
+}
+.line2{
+    border-top: 1px solid rgb(125, 129, 132);
+    margin-top: 20px;
+}
+.furniture{
+    width: 98%;
+    height: 330px;
+    margin: auto;
+    margin-top: 10px;
+    background-color: rgb(255, 255, 255);
+}
+.furniture > h2{
+    position: absolute;
+}
